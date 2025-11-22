@@ -1,5 +1,5 @@
 {
-  "name": "swoft/bean",
+  "name": "seagm-swoft/bean",
   "type": "library",
   "version": "v2.0.11",
   "keywords": [
@@ -16,9 +16,9 @@
   "require": {
     "php": ">7.1.0",
     "psr/container": "^1.0",
-    "swoft/annotation": "~2.0.0",
-    "swoft/event": "~2.0.0",
-    "swoft/stdlib": "~2.0.0"
+    "seagm-swoft/annotation": "~2.0.0",
+    "seagm-swoft/event": "~2.0.0",
+    "seagm-swoft/stdlib": "~2.0.0"
   },
   "autoload": {
     "psr-4": {
